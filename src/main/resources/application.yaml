@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: HomeWork-Spring14
+  datasource:
+    url: jdbc:postgresql://localhost:${DB_PORT:5415}/${DB_NAME:assignmentdb}
+    username: ${DB_USER:spring14usr}
+    password: ${DB_PASSWORD:MyNewPass123}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8081
